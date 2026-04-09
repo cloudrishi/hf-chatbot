@@ -66,4 +66,11 @@ Open your browser at `http://127.0.0.1:7860`
 - Clean Gradio chat UI
 - Ollama REST API integration
 
+## 🔮 Future Enhancements
+
+- [ ] Streaming responses
+- [ ] System prompt / persona customization
+- [ ] Swap model via UI dropdown (llama3.2, codellama)
+- [ ] Docker containerization
+
 ## 🏗️ Architecture
